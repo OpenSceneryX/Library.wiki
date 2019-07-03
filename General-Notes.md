@@ -1,14 +1,7 @@
-General Notes
-==
-
-Fonts
---
+# Fonts
 
 * OpenSceneryX font (for header, 'X', 'Enhanced By…' etc.) is Book Antiqua Bold
-
-
-Website Homepage editing
---
+# Website Homepage editing
 
 1. Editing the home page, or switching between visual and text editing, will usually strip out the spans around the `<h2>` text alongside the glass numbers. It should be:
 
@@ -25,8 +18,7 @@ Website Homepage editing
     <input alt="PayPal – The safer, easier way to pay online!" name="submit" …
     ```
 
-Checking colour behind transparent pixels
---
+# Checking colour behind transparent pixels
 
 For textures with transparency, the transparent pixels should not be white or light because this causes a 'halo' effect around objects / forests etc. To check the colour behind transparent pixels in Photoshop:
 
@@ -35,8 +27,7 @@ For textures with transparency, the transparent pixels should not be white or li
 3. Right-click layer mask and select _Disable Layer Mask_
 
 
-Fixing White Halo in PNG Texture
---
+# Fixing White Halo in PNG Texture
 
 To fix any white halo effect, the colour stored _behind_ all transparent pixels should be set to black. The first method is longer but it's easier to examine what's going on at each stage:
 
