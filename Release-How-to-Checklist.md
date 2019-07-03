@@ -1,4 +1,4 @@
-## Release Howto
+## Checklist for Creating New Release
 
 0. Pre-build the library
 
