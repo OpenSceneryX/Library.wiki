@@ -1,7 +1,8 @@
 ## Fonts
 
 * OpenSceneryX font (for header, 'X', 'Enhanced By…' etc.) is Book Antiqua Bold
-# Website Homepage editing
+
+## Website Homepage editing
 
 1. Editing the home page, or switching between visual and text editing, will usually strip out the spans around the `<h2>` text alongside the glass numbers. It should be:
 
