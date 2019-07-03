@@ -30,7 +30,9 @@ For textures with transparency, the transparent pixels should not be white or li
 
 ## Fixing White Halo in PNG Texture
 
-To fix any white halo effect, the colour stored _behind_ all transparent pixels should be set to black. The first method is longer but it's easier to examine what's going on at each stage:
+To fix any white halo effect, the colour stored _behind_ all transparent pixels should be set to black.
+
+### The first method is longer but it's easier to examine what's going on at each stage:
 
 1. Load PNG
 2. Duplicate layer
@@ -41,7 +43,7 @@ To fix any white halo effect, the colour stored _behind_ all transparent pixels 
 6. _Apply layer mask_ on the merged layer (creates a layer with transparency, but has black pixels beneath the transparent)
 7. Delete the unnecessary layer
 
-The second method is fast and efficient:
+### The second method is fast and efficient:
 
 1. Load PNG
 2. Ensure background colour is set to black
