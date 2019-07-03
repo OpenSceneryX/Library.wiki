@@ -1,5 +1,4 @@
-Checklist for New Items
-=======================
+## Checklist for New Items
 
 0. Investigate copyright
 
