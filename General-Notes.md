@@ -1,14 +1,14 @@
 General Notes
-=============
+==
 
 Fonts
------
+--
 
 * OpenSceneryX font (for header, 'X', 'Enhanced By…' etc.) is Book Antiqua Bold
 
 
 Website Homepage editing
-------------------------
+--
 
 1. Editing the home page, or switching between visual and text editing, will usually strip out the spans around the `<h2>` text alongside the glass numbers. It should be:
 
@@ -24,3 +24,34 @@ Website Homepage editing
 
     <input alt="PayPal – The safer, easier way to pay online!" name="submit" …
     ```
+
+Checking colour behind transparent pixels
+--
+
+For textures with transparency, the transparent pixels should not be white or light because this causes a 'halo' effect around objects / forests etc. To check the colour behind transparent pixels in Photoshop:
+
+1. Load PNG
+2. _Layers &rarr; Layer Mask &rarr; From Transparency_
+3. Right-click layer mask and select _Disable Layer Mask_
+
+
+Fixing White Halo in PNG Texture
+--
+
+To fix any white halo effect, the colour stored _behind_ all transparent pixels should be set to black. The first method is longer but it's easier to examine what's going on at each stage:
+
+1. Load PNG
+2. Duplicate layer
+2. In one of the duplicates, select _Layers &rarr; Layer Mask &rarr; From Transparency_ (creates a layer mask for that layer)
+3. Create new solid black colour layer, underneath other layers
+4. Merge the non layer-masked layer and the solid black layer (gives a layer with black where transparent was)
+5. Drag layer mask from its layer to the merged layer
+6. _Apply layer mask_ on the merged layer (creates a layer with transparency, but has black pixels beneath the transparent)
+7. Delete the unnecessary layer
+
+The second method is fast and efficient:
+
+1. Load PNG
+2. Ensure background colour is set to black
+2. _Select &rarr; Load Selection &rarr; Layer 0 Transparency_ (check _Invert_)
+3. _Edit &rarr; Fill…_ (choose _Background Colour_ and check _Preserve Transparency_)
