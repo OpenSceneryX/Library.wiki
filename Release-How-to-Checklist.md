@@ -1,5 +1,4 @@
-Release Howto
-=============
+## Release Howto
 
 0. Pre-build the library
 
