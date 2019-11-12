@@ -143,6 +143,6 @@
     - Tweet
     - Reddit r/Xplane
 
-30. Drop `library.txt` into Backup Library project
+30. Drop `library.txt` into [Backup Library project](https://github.com/aussig/X-Plane-Backup-Library)
 
 31. If any new items are part of a third party library, then create / update the special opensceneryx file within that library in the Backup Library project
