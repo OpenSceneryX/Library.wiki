@@ -139,11 +139,11 @@
     - Update first post in [x-plane.org main OpenSceneryX thread](https://forums.x-plane.org/index.php?/forums/topic/25174-opensceneryx-v320-released/)
     - Create a new post in the [x-plane.org 'General' forum](https://forums.x-plane.org/index.php?/forums/forum/1-general-x-plane-forum/) and request transfer to 'News' forum
     - Create a new post in the [thresholdx.net 'OpenSceneryX Announcements' forum](https://forum.thresholdx.net/forum/157-announcements/)
-    - Post an article on opensceneryx.com
+    - Post an article on [opensceneryx.com](https://www.opensceneryx.com)
     - Tweet to [@OpenSceneryX](https://twitter.com/opensceneryx)
     - Facebook to [/OpenSceneryX](https://www.facebook.com/OpenSceneryX) 
     - Reddit to [r/Xplane](https://www.reddit.com/r/Xplane/)
 
 30. Drop `library.txt` into [Backup Library project](https://github.com/aussig/X-Plane-Backup-Library)
 
-31. If any new items are part of a third party library, then create / update the special opensceneryx file within that library in the Backup Library project
+31. If any new items are part of a third party library, then create / update the special opensceneryx file within that library in the [Backup Library project](https://github.com/aussig/X-Plane-Backup-Library)
