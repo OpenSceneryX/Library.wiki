@@ -14,9 +14,9 @@
 
 2. Create release branch
 
-3. Update release notes to include version and date
+3. Update [release notes](https://github.com/OpenSceneryX/Library/blob/develop/support/_releasenotes.html) to include version and date
 
-4. Update "Enhanced By" logo to correct version number, export as PNG and run through ImageOptim
+4. Update ["Enhanced By" logo](https://github.com/OpenSceneryX/Library/blob/develop/support/Enhanced%20by%20Logo.psd) to correct version number, export as PNG and run through [ImageOptim](https://imageoptim.com)
 
 5. Commit release changes, tag and merge release changes back into develop
 
@@ -35,7 +35,7 @@
     $ zip -r OpenSceneryX-x.x.x.zip OpenSceneryX-x.x.x
     ```
 
-8. Run Manifester on built `OpenSceneryX-x.x.x` folder and save `manifest.xml`
+8. Run [Manifester](https://github.com/OpenSceneryX/Manifester) on built `OpenSceneryX-x.x.x` folder and save `manifest.xml`
 
 9. Zip `manifest.xml` using the command line
 
