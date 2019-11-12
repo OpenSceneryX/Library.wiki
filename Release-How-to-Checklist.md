@@ -90,11 +90,13 @@
     - Monolithic zip file `OpenSceneryX-x.x.x.zip`
     - `manifest.xml.zip`
     - `/repository`
+    - `/library`
 
 1. In AWS Cloudfront console, create invalidatation in downloads.opensceneryx.com distribution for:
 
     ```txt
     /repository/*
+    /library/*
     /manifest.xml.zip
     ```
 
