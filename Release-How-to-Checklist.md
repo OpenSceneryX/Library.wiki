@@ -131,7 +131,7 @@
 
 27. Log in to Bing Webmaster tools and resubmit `library-sitemap.xml`
 
-28. Create new section in release note for next changes
+28. Create new section in [release notes](https://github.com/OpenSceneryX/Library/blob/develop/support/_releasenotes.html) for next changes
 
 29. Promotion:
 
