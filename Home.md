@@ -1,3 +1,5 @@
-Welcome to the OpenSceneryX Library wiki!
+![OpenSceneryX](https://www.opensceneryx.com/custom/uploads/2018/08/Montage.jpg)
 
-Navigate the sections using the menu.
+## Welcome to the OpenSceneryX Library Wiki
+
+Navigate the sections using the menu on the right.
