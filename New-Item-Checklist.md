@@ -12,7 +12,7 @@
 
 5. If item supports seasonal variants and contains snow, it is important to export both `winter_snow` and `winter_deep_snow` variants, even if they are the same. This is to ensure that plugins that support both modes show snowy items in both cases as they are mutually exclusive. `winter` is used for common items across both snow and no snow (e.g. grass that disappears), `winter_no_snow` is obviously used for bare winter variants without snow.
 
-6. Convert to v8 format?
+6. Convert to v8 format if V7.
 
 7. Remove any baked-in ground shadows
 
