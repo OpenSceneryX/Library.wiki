@@ -74,7 +74,7 @@
 1. Upload the following into AWS S3 Bucket:
 
     - `OpenSceneryX-DeveloperPack-x.x.x.zip`
-    - Monolithic zip file `OpenSceneryX-x.x.x.zip`
+    - Monolithic zip file `OpenSceneryX-x.x.x.zip` (give this an obfuscated name)
     - `manifest.xml.zip`
 
 1. Use AWS cli to sync the new repository:
