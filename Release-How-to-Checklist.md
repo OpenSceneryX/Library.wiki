@@ -31,7 +31,7 @@
 1. Use AWS cli to sync the library structure to S3. This is to allow 3D previews on site:
 
     ```bash
-    $ cd OpenSceneryX-x.x.x/
+    $ cd builds/x.x.x/OpenSceneryX-x.x.x/
     $ aws s3 sync . s3://opensceneryx/library
     ```
 
