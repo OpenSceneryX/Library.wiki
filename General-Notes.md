@@ -49,3 +49,15 @@ To fix any white halo effect, the colour stored _behind_ all transparent pixels 
 2. Ensure background colour is set to black
 2. _Select &rarr; Load Selection &rarr; Layer 0 Transparency_ (check _Invert_)
 3. _Edit &rarr; Fill…_ (choose _Background Colour_ and check _Preserve Transparency_)
+
+## Fixing DDS Textures that don't Load in X-Plane
+
+Some DDS textures, though valid, fail to load in X-Plane throwing an error. Although [xptools](https://github.com/X-Plane/xptools) ought to work, DDSTool sometimes throws a png load error, so a more reliable method is to use ImageMagick.
+
+1. Install ImageMagick if not already present.
+2. Use the following ImageMagick command to convert the PNG to DDS:
+
+    ```bash
+    $ convert -format dds -define dds:compression=dxt5 <source.png> <destination.dds>
+    ```
+
