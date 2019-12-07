@@ -22,7 +22,7 @@
 
 10. Check texture size and check powers of 2, scale down if appropriate.
 
-11. Run textures through ImageOptim.
+11. Run textures through [ImageOptim](https://imageoptim.com/mac).
 
 12. Convert textures to DDS using [pngtodds.sh](https://github.com/OpenSceneryX/Library/blob/develop/bin/pngtodds.sh).
 
