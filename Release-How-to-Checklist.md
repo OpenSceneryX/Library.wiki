@@ -28,7 +28,7 @@
 
     ENSURE 'y' is selected for 'Build PDF'
 
-1. Use AWS cli to sync the library structure to S3. This is to allow 3D previews on site:
+1. Use [AWS CLI](https://aws.amazon.com/cli/) to sync the library structure to S3. This is to allow 3D previews on site:
 
     ```bash
     $ cd builds/x.x.x/OpenSceneryX-x.x.x/
