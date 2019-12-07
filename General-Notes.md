@@ -1,6 +1,6 @@
 ## Fonts
 
-* OpenSceneryX font (for header, 'X', 'Enhanced By…' etc.) is Book Antiqua Bold
+* OpenSceneryX font (for header, 'X', 'Enhanced By…' etc.) is [Book Antiqua](https://docs.microsoft.com/en-us/typography/font-list/book-antiqua) Bold
 
 ## Website Homepage editing
 
@@ -52,7 +52,7 @@ To fix any white halo effect, the colour stored _behind_ all transparent pixels 
 
 ## Fixing DDS Textures that don't Load in X-Plane
 
-Some DDS textures, though valid, fail to load in X-Plane throwing an error. Although [xptools](https://github.com/X-Plane/xptools) ought to work, DDSTool sometimes throws a png load error, so a more reliable method is to use ImageMagick.
+Some DDS textures, though valid, fail to load in X-Plane throwing an error. Although [xptools](https://github.com/X-Plane/xptools) ought to work, DDSTool sometimes throws a png load error, so a more reliable method is to use [ImageMagick](https://imagemagick.org).
 
 1. Install ImageMagick if not already present.
 2. Use the following ImageMagick command to convert the PNG to DDS:
