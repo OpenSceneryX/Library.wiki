@@ -61,3 +61,10 @@ Some DDS textures, though valid, fail to load in X-Plane throwing an error. Alth
     $ convert -format dds -define dds:compression=dxt5 <source.png> <destination.dds>
     ```
 
+## Incorporating changes from SAM Seasons SDK Library
+
+The [SAM Seasons SDK Library](https://dev.stairport-sceneries.com/sam/sam_seasons_sdk) is managed in a Git repo, we therefore pull changes into a local repo. However, this library is not fully incorporated into OpenSceneryX, so we pick and choose what we want.  It's therefore useful to be able to extract a set of changed files between two of their commits so we can select what we want from those changes. [This article](https://stackoverflow.com/a/28501957) gives a very useful command to do this:
+
+```bash
+$ git diff-tree -r --no-commit-id --name-only <first-commit-SHA> <second-commit-SHA> | xargs tar -rf test.tar
+``` 
