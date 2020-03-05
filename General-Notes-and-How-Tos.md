@@ -76,7 +76,7 @@ Also, a large segment of this library is based on FlyAgi's original Vegetation l
 
 All **forests** are in `forests/default_replacement_1000`
 
-The only **objects** are:
+The only vegetation **objects** are:
 
 * `objects/vegetation/acer/3/*`
 * `objects/vegetation/corylus/1/*`
