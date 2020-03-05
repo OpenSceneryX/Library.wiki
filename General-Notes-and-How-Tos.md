@@ -67,3 +67,19 @@ Also, a large segment of this library is based on FlyAgi's original Vegetation l
 5. Remove all lines that don't start `SAM_Library/SAM_Seasons_SDK/Vegetation`, but keep a note of these as they will need updating manually (we can only automatically process stuff that originally appeared in the FlyAgi Vegetation library). These lines will all appear at the top.
 6. Replace all occurrences of `SAM_Library/SAM_Seasons_SDK/Vegetation` with `FlyAgi_Vegetation`.
 7. Run `update_thirdparty_library.py` using `FlyAgi_Vegetation` as the 3rd party library name.
+
+### Notes on SAM SDK Seasons vs OSX Seasons
+
+* `Season_Winter` -> `winter_no_snow`
+* `Season_Deepwinter` -> `winter_snow`
+* `Season_Snowytrees` -> `winter_deep_snow`
+
+All **forests** are in `forests/default_replacement_1000`
+
+The only **objects** are:
+
+* `objects/vegetation/acer/3/*`
+* `objects/vegetation/corylus/1/*`
+* `objects/vegetation/quercus/16/*`
+* `objects/vegetation/quercus/17/*`
+    
