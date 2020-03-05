@@ -48,8 +48,22 @@ Some DDS textures, though valid, fail to load in X-Plane throwing an error. Alth
 
 ## Incorporating changes from SAM Seasons SDK Library
 
+### Finding Differences
+
 The [SAM Seasons SDK Library](https://dev.stairport-sceneries.com/sam/sam_seasons_sdk) is managed in a Git repo, we therefore pull changes into a local repo. However, this library is not fully incorporated into OpenSceneryX, so we pick and choose what we want.  It's therefore useful to be able to extract a set of changed files between two of their commits so we can select what we want from those changes. [This article](https://stackoverflow.com/a/28501957) gives a very useful command to do this:
 
 ```bash
 $ git diff-tree -r --no-commit-id --name-only <first-commit-SHA> <second-commit-SHA> | xargs tar -rf test.tar
 ``` 
+
+### Updating Vegetation Changes
+
+Also, a large segment of this library is based on FlyAgi's original Vegetation library. We can therefore use this to automatically update the vegetation content from SAM SDK. Follow these steps:
+
+1. Rename containing folder to `FlyAgi_Vegetation`.
+2. Remove everything not in `REGION default` sections (there are multiple).
+3. Replace all occurrences of `EXPORT_EXCLUDE` with `EXPORT`.
+4. Select all and `sort lines unique ascending`.
+5. Remove all lines that don't start `SAM_Library/SAM_Seasons_SDK/Vegetation`, but keep a note of these as they will need updating manually (we can only automatically process stuff that originally appeared in the FlyAgi Vegetation library). These lines will all appear at the top.
+6. Replace all occurrences of `SAM_Library/SAM_Seasons_SDK/Vegetation` with `FlyAgi_Vegetation`.
+7. Run `update_thirdparty_library.py` using `FlyAgi_Vegetation` as the 3rd party library name.
