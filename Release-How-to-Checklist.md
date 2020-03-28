@@ -112,10 +112,10 @@
     $ mv wp/maintenance-disabled wp/.maintenance
     ```
 
-1. Move `/doc/`, `/extras/`, `/facades/`, `/forests/`, `/lines/`, `/objects/`, `/polygons/`, `/library-sitemap.xml` and `robots.txt` from webroot into `/old/`
+1. Move `/decals/`, `/doc/`, `/extras/`, `/facades/`, `/forests/`, `/lines/`, `/objects/`, `/polygons/`, `/library-sitemap.xml` and `robots.txt` from webroot into `/old/`
 
     ```bash
-    $ mv doc ../old/ && mv extras ../old/ && mv facades ../old/ && mv forests ../old/ && mv lines ../old/ && mv objects ../old/ && mv polygons ../old/ && mv library-sitemap.xml ../old/ && mv robots.txt ../old/
+    $ mv decals ../old/ && mv doc ../old/ && mv extras ../old/ && mv facades ../old/ && mv forests ../old/ && mv lines ../old/ && mv objects ../old/ && mv polygons ../old/ && mv library-sitemap.xml ../old/ && mv robots.txt ../old/
     ```
 
 1. Move `/new/OpenSceneryX-Website-x.x.x/*` to webroot
