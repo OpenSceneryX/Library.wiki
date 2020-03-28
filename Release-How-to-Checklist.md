@@ -136,6 +136,11 @@
 
 1. Log into Cloudflare and clear all caches.
 
+1. In AWS console, delete all old versions:
+
+    - `OpenSceneryX-DeveloperPack-y.y.y.zip`
+    - `OpenSceneryX-y.y.y-xx.zip`
+
 1. Log in to Google Search Console and resubmit `library-sitemap.xml`
 
 1. Log in to Bing Webmaster tools and resubmit `library-sitemap.xml`
