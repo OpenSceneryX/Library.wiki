@@ -86,9 +86,9 @@
 
 1. Ensure AWS S3 permissions on the following are public:
 
+    - `OpenSceneryX-DeveloperPack-x.x.x.zip`
     - `manifest.xml.zip`
     - `/library`
-    - `OpenSceneryX-DeveloperPack-x.x.x.zip`
     - Monolithic zip file `OpenSceneryX-x.x.x.zip`
     - `/repository`
 
