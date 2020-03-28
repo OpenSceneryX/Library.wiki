@@ -86,11 +86,11 @@
 
 1. Ensure AWS S3 permissions on the following are public:
 
+    - `manifest.xml.zip`
+    - `/library`
     - `OpenSceneryX-DeveloperPack-x.x.x.zip`
     - Monolithic zip file `OpenSceneryX-x.x.x.zip`
-    - `manifest.xml.zip`
     - `/repository`
-    - `/library`
 
 1. In AWS Cloudfront console, create invalidatation in downloads.opensceneryx.com distribution for:
 
