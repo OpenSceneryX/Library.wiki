@@ -85,15 +85,24 @@ The only vegetation **objects** are:
     
 ## Importing `.obj` files into Blender
 
-There is no direct way to do this for Blender 2.8, but it can be done via the 3DS file format into Blender 2.7 (the 3DS importer has not yet been updated for Blender 2.8). To import to 2.7:
+There is no direct way to do this for Blender 2.8, but it can be done via the 3DS file format into Blender 2.7 (the 3DS importer has not yet been updated for Blender 2.8). However, note that this process messes up the axes. To import to 2.7:
 
 1. Run the [xptools](https://github.com/X-Plane/xptools) command-line utility `ObjConverter` on the `.obj` file:
     ```bash
     $ ObjConverter --obj23ds <source_file> <destination_file>
     ```
 1. Import the resulting file into Blender 2.7: _File_->_Import_->_3d Studio (.3ds)_
+1. Clear all scaling (_SPACEBAR_ then search for _clear scale_) then apply
+1. Select the object
+1. Go to texture paint mode
+1. Go to _Slots_ in the tools panel
+1. Select _Painting Mode_ -> _Image_
+1. Select _Open_ below _Canvas Image_
+1. Navigate to the PNG or DDS texture
 
 ## Finding Door Locations for Aircraft
 
 1. Import into Blender (see above)
-1. Position the 3D cursor at the foot of the middle of the door and read off the coordinates of the cursor: _N_ -> _3D Cursor_ -> _X_, _Y_ and _Z_
+1. Position the 3D cursor at the bottom left hand corner of the door and read off the coordinates of the cursor: _N_ -> _3D Cursor_ -> _X_, _Y_ and _Z_
+1. As the axes are messed up by the import, the _X_ axis value must be changed to be negative and the _Y_ and _Z_ axis values must be swapped over.
+ 
