@@ -92,3 +92,8 @@ There is no direct way to do this for Blender 2.8, but it can be done via the 3D
     $ ObjConverter --obj23ds <source_file> <destination_file>
     ```
 1. Import the resulting file into Blender 2.7: _File_->_Import_->_3d Studio (.3ds)_
+
+## Finding Door Locations for Aircraft
+
+1. Import into Blender (see above)
+1. Position the 3D cursor at the foot of the middle of the door and read off the coordinates of the cursor: _N_ -> _3D Cursor_ -> _X_, _Y_ and _Z_
