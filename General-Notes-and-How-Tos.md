@@ -83,3 +83,12 @@ The only vegetation **objects** are:
 * `objects/vegetation/quercus/16/*`
 * `objects/vegetation/quercus/17/*`
     
+## Importing `.obj` files into Blender
+
+There is no direct way to do this for Blender 2.8, but it can be done via the 3DS file format into Blender 2.7 (the 3DS importer has not yet been updated for Blender 2.8). To import to 2.7:
+
+1. Run the [xptools](https://github.com/X-Plane/xptools) command-line utility `ObjConverter` on the `.obj` file:
+    ```bash
+    $ ObjConverter --obj23ds <source_file> <destination_file>
+    ```
+1. Import the resulting file into Blender 2.7: _File_->_Import_->_3d Studio (.3ds)_
