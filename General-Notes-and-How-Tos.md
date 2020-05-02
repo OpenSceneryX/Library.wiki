@@ -121,7 +121,8 @@ To unpack a texture and use it for exporting an X-Plane model:
 1. In the `Surface` sub-panel, the texture name should be shown in the `Color` field.
 1. Expand the `Color` field panel (expansion arrow to the left).
 1. Click `Unpack Image` (small box icon) and select `Write file to current directory (overwrite existing file)`. This saves the texture in a `textures` subfolder next to the `.blend` file.
-1. If the unpacked image contains spaces: Rename the texture file on disk to remove these and then click `Open Image` (folder icon) which will have replaced the `Unpack image` icon. Browse to the renamed texture and select it.
+1. If the unpacked image contains spaces: Rename the texture file on disk to remove these and then click `Open Image` (folder icon) which will have replaced the `Unpack image` icon. It's worth moving the texture up a folder level out of the `textures` folder at the same time. Browse to the renamed texture and select it.
+1. Check whether the object has a bump map texture too in the `Displacement` sub-panel and perform the same unpack operation if so.
 1. Open the `Scene Properties` panel.
 1. In the `X-Plane` sub-panel, add the collection to `Exportable Collections`.
 1. Set the exportable collection to be either `Instanced Scenery Object` for non-animated objects or `Scenery Object` for animated objects.
