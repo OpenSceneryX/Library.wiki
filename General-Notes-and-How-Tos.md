@@ -128,4 +128,5 @@ To unpack a texture and use it for exporting an X-Plane model:
 1. Set the exportable collection to be either `Instanced Scenery Object` for non-animated objects or `Scenery Object` for animated objects.
 1. Browse to and select the texture in the `Default` texture field.
 1. Choose other options as required.
+1. Delete any lamps that were used to light the scene and are not part of the object.
 1. Click `Export OBJs` at the top of the panel.
