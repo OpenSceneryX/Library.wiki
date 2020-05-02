@@ -20,9 +20,9 @@
 
 5. If `info.txt` has been supplied, check the contents and check line endings are UNIX.
 
-6. Create screenshot (automatically using [generate_screenshots.sh script](https://github.com/OpenSceneryX/Library/blob/develop/bin/generate_screenshots.sh) if desired).
+6. Create screenshot (if an object, automatically using [generate_screenshots.sh script](https://github.com/OpenSceneryX/Library/blob/develop/bin/generate_screenshots.sh) if desired), and run `screenshot.jpg` through [Process Screenshot AppleScript](https://github.com/OpenSceneryX/Library/tree/develop/bin/Process%20Screenshot.app/Contents) if not using generation script.
 
-7. Run `screenshot.jpg` through [Process Screenshot AppleScript](https://github.com/OpenSceneryX/Library/tree/develop/bin/Process%20Screenshot.app/Contents) if not using generation script.
+7. If an object, run through automatic dimensioning script [process_object_dimensions.py script](https://github.com/OpenSceneryX/Library/blob/develop/bin/process_object_dimensions.py).
 
 8. [Build library](https://github.com/OpenSceneryX/Library/blob/develop/bin/build.py) to ensure no build issues.
 
@@ -30,4 +30,4 @@
 
 10. Tweet.
 
-11. Commit.
+12. Commit.
