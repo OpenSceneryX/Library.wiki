@@ -105,4 +105,26 @@ There is no direct way to do this for Blender 2.8, but it can be done via the 3D
 1. Import into Blender (see above)
 1. Position the 3D cursor at the bottom left hand corner of the door and read off the coordinates of the cursor: _N_ -> _3D Cursor_ -> _X_, _Y_ and _Z_
 1. As the axes are messed up by the import, the _X_ axis value must be changed to be negative and the _Y_ and _Z_ axis values must be swapped over.
- 
+
+## Extracting Packed Textures from Blender 2.8.x
+
+Most 3rd party Blender models (e.g. from [BlendSwap](https://www.blendswap.com/) have their textures packed into the `.blend` file.
+
+**NOTE 1: Export using [XPlane2Blender](/X-Plane/XPlane2Blender) only works if you have a single texture in the model. If there are multiples, they need to be combined and some UV editing needs to be done.**
+
+**NOTE 2: Standard material colours are not (currently) exported by [XPlane2Blender](/X-Plane/XPlane2Blender). So to get a textured model, all faces must be UV textured.**
+
+To unpack a texture and use it for exporting an X-Plane model:
+
+1. Open the `Materials` panel.
+1. Select the material that uses the texture, if not already selected.
+1. In the `Surface` sub-panel, the texture name should be shown in the `Color` field.
+1. Expand the `Color` field panel (expansion arrow to the left).
+1. Click `Unpack Image` (small box icon) and select `Write file to current directory (overwrite existing file)`. This saves the texture in a `textures` subfolder next to the `.blend` file.
+1. If the unpacked image contains spaces: Rename the texture file on disk to remove these and then click `Open Image` (folder icon) which will have replaced the `Unpack image` icon. Browse to the renamed texture and select it.
+1. Open the `Scene Properties` panel.
+1. In the `X-Plane` sub-panel, add the collection to `Exportable Collections`.
+1. Set the exportable collection to be either `Instanced Scenery Object` for non-animated objects or `Scenery Object` for animated objects.
+1. Browse to and select the texture in the `Default` texture field.
+1. Choose other options as required.
+1. Click `Export OBJs` at the top of the panel.
