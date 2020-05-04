@@ -108,7 +108,7 @@ There is no direct way to do this for Blender 2.8, but it can be done via the 3D
 
 ## Extracting Packed Textures from Blender 2.8.x
 
-Most 3rd party Blender models (e.g. from [BlendSwap](https://www.blendswap.com/) have their textures packed into the `.blend` file.
+Most 3rd party Blender models (e.g. from [BlendSwap](https://www.blendswap.com/)) have their textures packed into the `.blend` file.
 
 **NOTE 1: Export using [XPlane2Blender](/X-Plane/XPlane2Blender) only works if you have a single texture in the model. If there are multiples, they need to be combined and some UV editing needs to be done.**
 
