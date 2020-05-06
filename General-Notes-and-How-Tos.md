@@ -85,6 +85,14 @@ The only vegetation **objects** are:
     
 ## Importing `.obj` files into Blender
 
+### Method 1 - The Best Way Via AC3D
+
+The [X-Plane `.obj` importer for AC3D](http://www.inivis.com/forum/showthread.php?t=7032) is excellent and preserves everything, although AC3D is a commercial product.
+
+To use this method, import to AC3D, then save as native AC3D format, then use the [Blender AC3D importer](https://github.com/NikolaiVChr/Blender-AC3D/) (2.80 branch) to import into Blender.
+
+### Method 2 - A Convoluted Way Without Cost Implications
+ 
 There is no direct way to do this for Blender 2.8, but it can be done via the 3DS file format into Blender 2.7 (the 3DS importer has not yet been updated for Blender 2.8). However, note that this process messes up the axes. To import to 2.7:
 
 1. Run the [xptools](https://github.com/X-Plane/xptools) command-line utility `ObjConverter` on the `.obj` file:
