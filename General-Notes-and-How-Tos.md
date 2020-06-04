@@ -141,3 +141,40 @@ To unpack a texture and use it for exporting an X-Plane model:
 
 ## Workflow for Importing and Optimising an Object via Blender
 
+### Initial Import to Blender
+
+1. Take copy of original and save as object_legacy.obj
+1. Import .obj to AC3D using http://www.inivis.com/forum/showthread.php?t=7032 
+1. Save as .ac file
+1. Import .ac to Blender using https://github.com/NikolaiVChr/Blender-AC3D/tree/2.80 
+1. Note that X-Plane named lights are imported as legacy lights (though they are titled with the name), and they will not export correctly. So in the Light data properties -> X-Plane, change the type to ‘Named’ and set the Name to be the same as the imported light title. To apply to multiple lights, select all lights then right click the field you want to replicate and choose ‘Copy to Selected’.
+
+### Centering an Object
+
+1. Select the primary object in Object mode
+1. Select Object -> Set Origin -> Origin to Geometry and choose Bounds Centre in the options panel for Origin to Geometry
+1. Select all objects (in case there are separate lights)
+1. Rotate all objects appropriately (align N/S)
+1. Move the primary object so its origin is at the centre of the axes. If there is just one object, this can be done by setting the X and Z to 0 in Object Properties -> Transform -> Location
+
+### Reducing Vertices
+
+1. In Edit mode, select all vertices 
+1. Mesh -> Clean up -> Merge by Distance. In the settings panel, Merge Distance = 0.1m works well for most objects.
+1. Mesh -> Clean up -> Limited Dissolve can work well for meshes with lots of curved surfaces or strangely split surfaces. In the settings panel, Delimit = ‘UVs’ must be selected.
+1. Select -> Select All By Trait -> Interior Faces then delete selected
+1. Import can can mess up UV mapping, so carefully review object and re-map if required (the UV Magic Plugin provides copy/paste UV, which is very useful)
+1. It can also mess up normals, most problems are fixed by Mesh -> Normals -> Recalculate Outside (SHIFT-N). A visual check can be done by showing the 'Face Orientation' overlay in the overlays settings. Faces are coloured by their normals.
+1. If necessary, add a Decimate modifier to the object and play with the various options and levels
+
+### Exporting to X-Plane
+
+1. Set the appropriate collection as ’Exportable’ in Scene Properties -> X-Plane
+1. Assign texture(s) in the exported Collection
+1. Set export type to ‘Instanced Scenery Object’ unless it has animation, in which case use ‘Scenery Object’
+1. Create LODs if required, with LOD distance levels
+
+### LODs
+
+1. If LODS have been created in Scene Properties -> X-Plane, create a Collection for each LOD and place these collections inside the master exported Collection
+1. For each object
