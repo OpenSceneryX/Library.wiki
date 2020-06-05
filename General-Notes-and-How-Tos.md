@@ -160,7 +160,7 @@ To unpack a texture and use it for exporting an X-Plane® model:
 ### Reducing Vertices
 
 1. In _Edit_ mode, select all vertices 
-1. _Mesh_ &rarr; _Clean up_ &rarr; _Merge by Distance_. In the settings panel, _Merge Distance_ = `0.1m` works well for most objects.
+1. _Mesh_ &rarr; _Clean up_ &rarr; _Merge by Distance_. In the settings panel, _Merge Distance_ = `0.1m` works well for most objects, thought if there is a lot of fine detail a lower number may be needed.
 1. _Mesh_ &rarr; _Clean up_ &rarr; _Limited Dissolve_ can work well for meshes with lots of curved surfaces or strangely split surfaces. In the settings panel, _Delimit_ = `UVs` must be selected.
 1. _Select_ &rarr; _Select All By Trait_ &rarr; _Interior Faces_ then delete selected
 1. Import can can mess up UV mapping, so carefully review object and re-map if required (the [Magic UV](https://github.com/nutti/Magic-UV) Plugin provides copy/paste UV, which is very useful)
