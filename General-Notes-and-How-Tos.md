@@ -112,7 +112,7 @@ There is no direct way to do this for Blender 2.8, but it can be done via the 3D
 
 1. Import into Blender (see above)
 1. Position the 3D cursor at the bottom left hand corner of the door and read off the coordinates of the cursor: _N_ -> _3D Cursor_ -> _X_, _Y_ and _Z_
-1. As the axes are messed up by the import, the _X_ axis value must be changed to be negative and the _Y_ and _Z_ axis values must be swapped over.
+1. As the axes are messed up by the import (if method 2 above was used), the _X_ axis value must be changed to be negative and the _Y_ and _Z_ axis values must be swapped over.
 
 ## Extracting Packed Textures from Blender 2.8.x
 
