@@ -157,6 +157,7 @@
     - Tweet to [@OpenSceneryX](https://twitter.com/opensceneryx)
     - Facebook to [/OpenSceneryX](https://www.facebook.com/OpenSceneryX) 
     - Reddit to [r/Xplane](https://www.reddit.com/r/Xplane/)
+    - Post to [Google Currents](https://plus.google.com/) 
 
 1. Drop `library.txt` into [Backup Library project](https://github.com/aussig/X-Plane-Backup-Library)
 
