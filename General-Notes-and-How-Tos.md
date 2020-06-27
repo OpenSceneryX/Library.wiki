@@ -180,3 +180,7 @@ To unpack a texture and use it for exporting an X-Plane® model:
 1. For each LOD, define its _Near_ and _Far_ distance in metres.
 1. (Optional) For sensible organisation of the model, best create a Collection for each LOD and place these collections inside the master exported Collection. Organise objects into the appropriate Collection based on the complexity of the object.
 1. For each object, in _Object Properties_ &rarr; _X-Plane_, click _Override LODs_ and choose the LOD(s) to place the object in. More complex versions should go in lower-numbered LODs.
+
+## General Blender Editing Tricks
+
+1. To extrude some faces, but keeping the original and effectively "solidifying" the extrusion: Select the Faces, `Shift`+`D` (duplicate), `Esc` (cancel), `E` (extrude). Can also select the type of extrusion required in the menu (Extrude Region, Extrude Along Normals, Extrude Individual)
