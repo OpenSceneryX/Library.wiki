@@ -7,6 +7,10 @@
     2. Check and correct origin - tip of nose for vehicles, centred for most other objects - on all LOD layers. Long thin objects such as barriers should orient North / South.
     3. For vehicles: Check and correct orientation - pointing North - on all LOD layers.
     4. If object rotates in the wind, check it is aligned with the wind (straight down in WED) when rotated 0° (default). Also ensure it has the new WED directive to lock rotation: `#fixed_heading <deg>`.
+    5. Variants of the same object:
+        * With an identical model but different textures always go in subfolders.
+        * That vary in height always go in subfolders (all vegetation so far).
+        * That vary in width or depth sometimes go in subfolders, if appropriate.
 
 3. For textures:
     1. Remove any baked-in ground shadows.
