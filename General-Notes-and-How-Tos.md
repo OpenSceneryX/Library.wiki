@@ -91,6 +91,8 @@ The [X-Plane® `.obj` importer for AC3D](http://www.inivis.com/forum/showthread.
 
 To use this method, import to AC3D, then save as native AC3D format, then use the [Blender AC3D importer](https://github.com/NikolaiVChr/Blender-AC3D/) (2.80 branch) to import into Blender.
 
+Once in Blender, follow the [Blender Optimising Workflow](#workflow-for-importing-and-optimising-an-object-via-blender) below.
+
 ### Method 2 - A Convoluted Way Without Cost Implications
  
 There is no direct way to do this for Blender 2.8, but it can be done via the 3DS file format into Blender 2.7 (the 3DS importer has not yet been updated for Blender 2.8). However, note that this process messes up the axes. To import to 2.7:
