@@ -144,7 +144,7 @@ To unpack a texture and use it for exporting an X-Plane® model:
 1. Import `.ac` to Blender using https://github.com/NikolaiVChr/Blender-AC3D/tree/2.80 
 1. Note that X-Plane® named lights are imported as legacy lights (though they are titled with the name), and they will not export correctly. So in the _Light data properties_ &rarr; _X-Plane_, change the type to _Named_ and set the Name to be the same as the imported light title. To apply to multiple lights, select all lights then right click the field you want to replicate and choose _Copy to Selected_.
 1. Open the _Scene Properties_ panel.
-1. In the _X-Plane_ sub-panel, add the collection to _Exportable Collections_.
+1. In the _X-Plane_ sub-panel, add the collection to _Root Collections_.
 1. Set the exportable collection to be either _Instanced Scenery Object_ for non-animated objects or _Scenery Object_ for animated objects.
 1. Browse to and select the texture in the _Default_ texture field.
 1. Choose other options as required.
